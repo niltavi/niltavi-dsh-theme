@@ -193,6 +193,22 @@ const pins = {
 }
 Object.assign(base, pins)
 
+// macOS sidebar: solid paper/throat column instead of vibrancy glass. The tint
+// becomes the opaque sidebar fill (covering the native blur), the washes go
+// clear, and glass controls fall back to the regular floating-button fills.
+const both = v => ({ light: v, dark: v })
+Object.assign(darwin, {
+  '--dsw-specific-sidebar-tint': both('var(--dsw-specific-sidebar-fill)'),
+  '--dsw-specific-sidebar-wash-top': both('transparent'),
+  '--dsw-specific-sidebar-wash-top-clear': both('transparent'),
+  '--dsw-specific-sidebar-wash-bottom': both('transparent'),
+  '--dsw-specific-sidebar-wash-bottom-clear': both('transparent'),
+  '--dsw-specific-sidebar-glass-fill': both('var(--dsw-alias-button-floating-fill)'),
+  '--dsw-specific-sidebar-glass-hover': both('var(--dsw-alias-button-floating-hover)'),
+  '--dsw-specific-sidebar-glass-collapsed-fill': both('transparent'),
+  '--dsw-specific-sidebar-glass-collapsed-hover': both('var(--dsw-alias-interactive-bg-hover)'),
+})
+
 const tokens = { base, darwin }
 mkdirSync(join(root, 'lib'), { recursive: true })
 writeFileSync(join(root, 'lib/tokens.json'), JSON.stringify(tokens, null, 2) + '\n')
