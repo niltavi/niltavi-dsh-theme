@@ -22,7 +22,8 @@
   "scripts": {
     "build": "node scripts/generate.mjs",
     "sync": "sh scripts/sync-vendor.sh && node scripts/generate.mjs",
-    "screenshots": "node demo/capture.mjs"
+    "screenshots": "node demo/capture.mjs",
+    "icons": "node scripts/icons.mjs"
   },
   "dsh": {
     "bundle": {

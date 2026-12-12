@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/icon/favicon.svg" width="112" height="112" alt="niltavi-dsh-theme" />
+
 # niltavi-dsh-theme
 
 *Niltavi colours for the DeepSeek Harness client*
