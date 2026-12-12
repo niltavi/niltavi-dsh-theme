@@ -23,7 +23,8 @@
     "build": "node scripts/generate.mjs",
     "sync": "sh scripts/sync-vendor.sh && node scripts/generate.mjs",
     "screenshots": "node demo/capture.mjs",
-    "icons": "node scripts/icons.mjs"
+    "icons": "node scripts/icons.mjs",
+    "social-preview": "node scripts/social-preview.mjs"
   },
   "dsh": {
     "bundle": {

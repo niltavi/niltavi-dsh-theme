@@ -20,6 +20,7 @@ This repository is a DeepSeek Harness plugin bundle. It has no runtime code of i
 | Install into the desktop app | `dsh plugin --profile desktop add <repo path>`, then quit and reopen DeepSeek Harness |
 | Regenerate README screenshots | `npm install`, then `npm run screenshots` (needs Google Chrome; set `CHROME_PATH` otherwise) |
 | Regenerate the app icon and favicons | `npm run icons` writes every file in `docs/assets/icon/` from the traced symbol in `scripts/icons.mjs`; the source print is `docs/assets/icon/source/print.png` |
+| Regenerate the GitHub social preview | `npm run social-preview` renders `docs/assets/social/preview.html` to `docs/assets/social/social-preview.png` (1280×640); upload it under Settings → General → Social preview |
 | Edit the sample data | `demo/trail-journal/` for files, `demo/mock-model.mjs` for the replies |
 
 ## How the theme applies
