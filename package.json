@@ -2,7 +2,6 @@
   "name": "niltavi-dsh-theme",
   "description": "Niltavi UI colour theme for the DeepSeek Harness client.",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -39,5 +38,16 @@
   },
   "devDependencies": {
     "puppeteer-core": "^24.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/niltavi/niltavi-dsh-theme.git"
+  },
+  "homepage": "https://github.com/niltavi/niltavi-dsh-theme#readme",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-theme",
+    "niltavi",
+    "theme"
+  ]
 }
