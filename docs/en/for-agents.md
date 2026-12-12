@@ -17,7 +17,8 @@ This repository is a DeepSeek Harness plugin bundle. It has no runtime code of i
 | Rebuild the token layer | `npm run build` |
 | Refresh the stock styles and the Niltavi palette, then rebuild | `npm run sync` (needs `/Applications/DeepSeek Harness.app` and a Niltavi UI checkout at `$NILTAVI_UI_DIR`, default `~/.cache/niltavi-ui/repo`) |
 | Change how a colour is mapped | `scripts/generate.mjs`: `remapRgb()` for the general rule, `pins` for single tokens, the `darwin` object for the macOS sidebar |
-| Install into the desktop app | `dsh plugin --profile desktop add <repo path>`, then quit and reopen DeepSeek Harness |
+| Install into the desktop app | `dsh plugin --profile desktop add <repo path>` for a working copy, or `github:niltavi/niltavi-dsh-theme` for the published one, then quit and reopen DeepSeek Harness |
+| Change the Plugins page entry | `locale/en.json` and `locale/zh.json` for the title and description; `icon.svg` is written by `npm run icons` |
 | Regenerate README screenshots | `npm install`, then `npm run screenshots` (needs Google Chrome; set `CHROME_PATH` otherwise) |
 | Regenerate the app icon and favicons | `npm run icons` writes every file in `docs/assets/icon/` from the traced symbol in `scripts/icons.mjs`; the source print is `docs/assets/icon/source/print.png` |
 | Regenerate the GitHub social preview | `npm run social-preview` renders `docs/assets/social/preview.html` to `docs/assets/social/social-preview.png` (1280×640); upload it under Settings → General → Social preview |

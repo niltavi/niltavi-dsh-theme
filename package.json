@@ -8,11 +8,15 @@
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "lib",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
   ],
   "license": "AGPL-3.0-only",
   "engines": {
@@ -49,5 +53,6 @@
     "dsh-theme",
     "niltavi",
     "theme"
-  ]
+  ],
+  "icon": "./icon.svg"
 }

@@ -91,6 +91,10 @@ const write = (name, data) => fs.writeFileSync(path.join(out, name), data)
 write('background.svg', svg(CANVAS, `  <rect width="${CANVAS}" height="${CANVAS}" fill="${PAPER}"/>`, 'niltavi-dsh-theme icon background'))
 write('foreground.svg', svg(CANVAS, `  <g transform="${place(CANVAS, GLYPH_BOX)}">${symbol('fg')}</g>`, 'niltavi-dsh-theme icon foreground'))
 
+// Plugin Manager icon: 36 x 36, symbol only on a transparent canvas, no <style>.
+// DSH draws the tile behind it.
+fs.writeFileSync(path.join(root, 'icon.svg'), svg(36, `  <g transform="${place(36, 24)}">${symbol('niltavi-dsh-theme')}</g>`, 'niltavi-dsh-theme'))
+
 // favicon.svg: light tile, dark tile through a media query.
 write('favicon.svg', svg(CANVAS, [
   `  <style>.bg { fill: ${PAPER}; } @media (prefers-color-scheme: dark) { .bg { fill: ${NIGHT}; } }</style>`,

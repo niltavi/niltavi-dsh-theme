@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Niltavi theme",
+    "description": "Repaints DeepSeek Harness in the Niltavi palette: warm paper and ink in light mode, night blue in dark mode, and niltava blue for focus and primary actions. Follows the system appearance and replaces the translucent macOS sidebar with a solid panel. Layout and behaviour stay unchanged."
+  }
+}
