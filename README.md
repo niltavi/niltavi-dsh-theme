@@ -19,7 +19,7 @@ The bundle uses the client's own theme API. It overrides the `--dsw-*` design to
 Install it into the desktop profile, then restart DeepSeek Harness:
 
 ```sh
-dsh plugin --profile desktop add github:niltavi/niltavi-dsh-theme
+dsh plugin --profile desktop add niltavi-dsh-theme
 ```
 
 To remove it, run `dsh plugin --profile desktop remove niltavi-dsh-theme`.
